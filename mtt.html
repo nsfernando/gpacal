@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Calculator | FOT MTT</title>
+    <meta name="description"
+        content="A modern and responsive GPA calculator for the Faculty of Technology (FOT) MTT program.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="title-group">
+                <h1>GPA Calculator</h1>
+                <p>Faculty of Technology (FOT) - MTT (Hons)</p>
+            </div>
+            <div class="controls">
+                <div class="theme-switch" id="themeToggle" title="Toggle Dark Mode">
+                    <div class="switch-dot"></div>
+                </div>
+                <button class="btn btn-primary" id="saveBtn" style="font-size: 0.8125rem;">
+                    Save GPA Values
+                </button>
+                <button class="btn btn-outline" id="resetBtn">
+                    Reset
+                </button>
+            </div>
+        </header>
+
+        <nav class="nav-tabs">
+            <a href="index.html" class="nav-tab">BICT Program</a>
+            <a href="bet.html" class="nav-tab">EET Program</a>
+            <a href="mtt.html" class="nav-tab active">MTT Program</a>
+        </nav>
+
+        <main id="courseContainer" data-program="mtt">
+            <!-- Courses will be dynamically loaded here -->
+            <div id="loader" style="text-align: center; padding: 3rem;">
+                <p>Loading your courses...</p>
+            </div>
+        </main>
+
+        <section class="results-card">
+            <div class="result-item">
+                <div class="result-label">Semester GPA (SGPA)</div>
+                <div class="result-value gpa-highlight" id="finalGPA">0.00</div>
+            </div>
+            <div class="result-item">
+                <div class="result-label">Total Credits</div>
+                <div class="result-value" id="totalCredits">0</div>
+            </div>
+            <div class="result-item">
+                <div class="result-label">Courses Counted</div>
+                <div class="result-value" id="courseCount">0</div>
+            </div>
+            <div class="result-item">
+                <button class="btn btn-primary" id="calculateBtn" style="background: white; color: var(--primary);">
+                    Update GPA
+                </button>
+            </div>
+        </section>
+
+        <footer
+            style="margin-top: 4rem; text-align: center; color: #64748b; font-size: 0.875rem; padding-bottom: 2rem;">
+            <p>&copy; Nisal_Fernando - rajarata ICT GPA Calculator. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

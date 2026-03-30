@@ -1,0 +1,106 @@
+[
+  {
+    "semester": "Year 1 Semester 1",
+    "courses": [
+      {"name":"Electronic Circuits","credits":2,"type":"C"},
+      {"name":"Program Designing and Programming","credits":3,"type":"C"},
+      {"name":"Productivity and Collaborative Tools","credits":1,"type":"C"},
+      {"name":"Fundamentals of Physics for Technology","credits":3,"type":"C"},
+      {"name":"Fundamentals of Mathematics for Technology","credits":3,"type":"C"},
+      {"name":"Communication Skills I","credits":2,"type":"NGP"},
+      {"name":"Personality Development","credits":2,"type":"C"}
+    ]
+  },
+  {
+    "semester": "Year 1 Semester 2",
+    "courses": [
+      {"name":"Human Computer Interaction","credits":2,"type":"C"},
+      {"name":"Skill Development Project I","credits":1,"type":"C"},
+      {"name":"Web Technologies","credits":2,"type":"C"},
+      {"name":"Introduction to Multimedia","credits":2,"type":"C"},
+      {"name":"Mathematics for Technology I","credits":3,"type":"C"},
+      {"name":"Communication Skills II","credits":2,"type":"NGP"},
+      {"name":"Principles of Management","credits":2,"type":"C"},
+      {"name":"Health and Wellbeing","credits":2,"type":"C"},
+      {"name":"Fundamentals of Electricity and Magnetism","credits":3,"type":"O"}
+    ]
+  },
+  {
+    "semester": "Year 2 Semester 1",
+    "courses": [
+      {"name":"Operating Systems","credits":2,"type":"C"},
+      {"name":"Data Structures and Algorithms","credits":3,"type":"C"},
+      {"name":"Object Oriented Programming","credits":3,"type":"C"},
+      {"name":"Software System Design","credits":2,"type":"C"},
+      {"name":"Skill Development Project II","credits":2,"type":"C"},
+      {"name":"Engineering Economics","credits":2,"type":"C"},
+      {"name":"Communication Skills III","credits":2,"type":"NGP"},
+      {"name":"Mathematics for Technology II","credits":3,"type":"O"}
+    ]
+  },
+  {
+    "semester": "Year 2 Semester 2",
+    "courses": [
+      {"name":"Computational Mathematics","credits":3,"type":"C"},
+      {"name":"Database Systems","credits":3,"type":"C"},
+      {"name":"Communication and Learning Skills","credits":1,"type":"C"},
+      {"name":"Fundamentals of Statistics","credits":2,"type":"C"},
+      {"name":"Data Communication and Networking","credits":2,"type":"C"},
+      {"name":"Introduction to Information Systems","credits":2,"type":"C"},
+      {"name":"Foreign Language","credits":2,"type":"C"},
+      {"name":"Ethics in Science and Technology","credits":2,"type":"C"}
+    ]
+  },
+  {
+    "semester": "Year 3 Semester 1",
+    "courses": [
+      {"name":"Software Project Management","credits":2,"type":"C"},
+      {"name":"Scientific Computer Applications","credits":2,"type":"C"},
+      {"name":"Skill Development Project III","credits":2,"type":"C"},
+      {"name":"Computational Statistics","credits":3,"type":"O"},
+      {"name":"Design and Analysis of Algorithms","credits":2,"type":"C"},
+      {"name":"Software Verification and Validation","credits":3,"type":"C"},
+      {"name":"Internet of Things","credits":3,"type":"O"},
+      {"name":"Advance Computer Networks","credits":2,"type":"O"},
+      {"name":"Basics of Virtual Reality","credits":2,"type":"O"},
+      {"name":"Legal and Patent Aspects","credits":1,"type":"C"}
+    ]
+  },
+  {
+    "semester": "Year 3 Semester 2",
+    "courses": [
+      {"name":"E-Business Systems","credits":2,"type":"C"},
+      {"name":"Computer Organization and Architecture","credits":2,"type":"C"},
+      {"name":"Information Security","credits":3,"type":"C"},
+      {"name":"Robotics","credits":3,"type":"O"},
+      {"name":"Advanced Software System Design","credits":2,"type":"O"},
+      {"name":"Embedded Systems","credits":3,"type":"C"},
+      {"name":"Research Methodology","credits":2,"type":"C"},
+      {"name":"Mobile Application Development","credits":2,"type":"O"},
+      {"name":"Basics of Game Development","credits":2,"type":"O"},
+      {"name":"Basics of Accountancy","credits":2,"type":"C"}
+    ]
+  },
+  {
+    "semester": "Year 4 Semester 1",
+    "courses": [
+      {"name":"Mobile Computing","credits":3,"type":"C"},
+      {"name":"Internet Applications","credits":2,"type":"C"},
+      {"name":"Software Engineering","credits":2,"type":"C"},
+      {"name":"Current Topics in Information Technology","credits":2,"type":"C"},
+      {"name":"Data Science","credits":3,"type":"O"},
+      {"name":"Artificial Intelligence","credits":2,"type":"O"},
+      {"name":"Digital Image Processing","credits":2,"type":"O"},
+      {"name":"Computer Graphics and Visualization","credits":2,"type":"O"},
+      {"name":"Entrepreneurship","credits":2,"type":"C"},
+      {"name":"Human Resource Management","credits":2,"type":"O"}
+    ]
+  },
+  {
+    "semester": "Year 4 Semester 2",
+    "courses": [
+      {"name":"Research Project","credits":8,"type":"C"},
+      {"name":"Industrial Training","credits":6,"type":"C"}
+    ]
+  }
+]

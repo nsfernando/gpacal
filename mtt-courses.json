@@ -1,0 +1,116 @@
+[
+  {
+    "semester": "Year 1 Semester 1",
+    "courses": [
+      {"code":"CMT1301","name":"Fundamentals of Physics for Technology","credits":3,"status":"C","type":"MBC"},
+      {"code":"CMT1302","name":"Fundamentals of Chemistry for Technology","credits":3,"status":"C","type":"MBC"},
+      {"code":"CMT1303","name":"Fundamentals of Mathematics for Technology","credits":3,"status":"C","type":"MBC"},
+      {"code":"CMT1304","name":"Fundamentals of Computer for Technology","credits":3,"status":"C","type":"MBC"},
+      {"code":"CML1201","name":"Personality Development","credits":2,"status":"C","type":"CST"},
+      {"code":"CML1202","name":"Presentation Skills","credits":2,"status":"C","type":"CST"},
+      {"code":"CMT1205","name":"Communication Skills I (English)","credits":2,"status":"NGP","type":"CST"}
+    ]
+  },
+  {
+    "semester": "Year 1 Semester 2",
+    "courses": [
+      {"code":"ENT1301","name":"Introduction to Basic Electronics","credits":3,"status":"C","type":"ESD"},
+      {"code":"ENT1302","name":"Fundamentals of Electricity and Magnetism","credits":3,"status":"C","type":"ESD"},
+      {"code":"CMT1307","name":"Mathematics for Technology I","credits":3,"status":"C","type":"MBC"},
+      {"code":"CMT1208","name":"Computer Programming for Technology","credits":2,"status":"C","type":"MBC"},
+      {"code":"ENT1204","name":"Workshop Technology I","credits":2,"status":"C","type":"ESD"},
+      {"code":"CML1203","name":"Principles of Management","credits":2,"status":"C","type":"CST"},
+      {"code":"CML1204","name":"Health and Wellbeing","credits":2,"status":"C","type":"CST"},
+      {"code":"CMT1209","name":"Communication Skills II","credits":2,"status":"NGP","type":"CST"},
+      {"code":"ENT1203","name":"Engineering Drawing","credits":2,"status":"C","type":"ESD"}
+    ]
+  },
+  {
+    "semester": "Year 2 Semester 1",
+    "courses": [
+      {"code":"MTT2201","name":"Fundamentals of Solid-State Physics","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT2202","name":"Chemistry for Materials Technology","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT2203","name":"Introduction to Ceramic Technology","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT2204","name":"Computer Aided Design (CAD)","credits":2,"status":"C","type":"ESD"},
+      {"code":"CMT2306","name":"Mathematics for Technology II","credits":3,"status":"C","type":"MBC"},
+      {"code":"CMT2301","name":"Fundamentals of Statistics for Technology","credits":3,"status":"C","type":"MBC"},
+      {"code":"CML2201","name":"Social Sciences and Humanities","credits":2,"status":"O","type":"CST"},
+      {"code":"CML2206","name":"Indigenous Technology","credits":2,"status":"O","type":"CST"},
+      {"code":"CML2202","name":"Engineering Economics","credits":2,"status":"C","type":"CST"},
+      {"code":"CMT2202","name":"Communication Skills III","credits":2,"status":"NGP","type":"CST"},
+      {"code":"ICT2304","name":"Object Oriented Programming","credits":3,"status":"O","type":"ESD"},
+      {"code":"MTT2206","name":"Graphical Programming","credits":2,"status":"O","type":"ESD"}
+    ]
+  },
+  {
+    "semester": "Year 2 Semester 2",
+    "courses": [
+      {"code":"MTT2210","name":"Mechanical Behavior of Materials","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT2311","name":"Ceramic Technology I","credits":3,"status":"C","type":"ESD"},
+      {"code":"MTT2205","name":"Introduction to Metallurgy","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT2207","name":"Measurements, Error Analysis and Instrumentation","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT2108","name":"Chemical Engineering Sciences","credits":1,"status":"C","type":"ESD"},
+      {"code":"MTT2209","name":"Introduction to Polymer Technology","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT2110","name":"Introduction to Thermodynamics","credits":1,"status":"C","type":"ESD"},
+      {"code":"CMT2203","name":"Computational Mathematics","credits":2,"status":"C","type":"MBC"},
+      {"code":"CML2204","name":"Foreign Language","credits":2,"status":"O","type":"CST"},
+      {"code":"CML2208","name":"Introduction to Marketing","credits":2,"status":"O","type":"CST"},
+      {"code":"CML2205","name":"Ethics in Science and Technology","credits":2,"status":"O","type":"CST"},
+      {"code":"ICT2206","name":"Multimedia and Web Technology","credits":2,"status":"O","type":"ESD"}
+    ]
+  },
+  {
+    "semester": "Year 3 Semester 1",
+    "courses": [
+      {"code":"MTT3308","name":"Polymer Technology I","credits":3,"status":"C","type":"ESD"},
+      {"code":"MTT3307","name":"Metallurgy I","credits":3,"status":"C","type":"ESD"},
+      {"code":"MTT3306","name":"Ceramic Technology II","credits":3,"status":"C","type":"ESD"},
+      {"code":"MTT3202","name":"Degradation of Materials","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT3103","name":"Ceramic Pilot Plant Practices","credits":1,"status":"O","type":"ESD"},
+      {"code":"MTT3204","name":"Workshop Technology II","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT3212","name":"Non-Destructive Testing of Materials","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT3111","name":"Thermodynamics for Materials Technology","credits":1,"status":"C","type":"ESD"},
+      {"code":"CML3101","name":"Legal and Patent Aspects","credits":1,"status":"O","type":"CST"}
+    ]
+  },
+  {
+    "semester": "Year 3 Semester 2",
+    "courses": [
+      {"code":"CML3102","name":"Industrial Safety","credits":1,"status":"C","type":"CST"},
+      {"code":"MTT3609","name":"Industrial Training","credits":6,"status":"C","type":"ESD"}
+    ]
+  },
+  {
+    "semester": "Year 4 Semester 1",
+    "courses": [
+      {"code":"MTT4201","name":"Fluid Mechanics","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT4121","name":"Research Methodology and Scientific Writing","credits":1,"status":"C","type":"ESD"},
+      {"code":"MTT4303","name":"Ceramic Technology III","credits":3,"status":"O","type":"ESD"},
+      {"code":"MTT4219","name":"Applied Mechanics","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT4104","name":"Glass Technology","credits":1,"status":"O","type":"ESD"},
+      {"code":"MTT4305","name":"Polymer Technology II","credits":3,"status":"O","type":"ESD"},
+      {"code":"MTT4206","name":"Mineral Processing","credits":2,"status":"O","type":"ESD"},
+      {"code":"MTT4307","name":"Metallurgy II","credits":3,"status":"O","type":"ESD"},
+      {"code":"MTT4820","name":"Research Project (Part I)","credits":0,"status":"C","type":"ESD"},
+      {"code":"MTT4108","name":"Directed Reading","credits":1,"status":"O","type":"ESD"},
+      {"code":"MTT4109","name":"Seminar","credits":1,"status":"O","type":"ESD"},
+      {"code":"MTT4210","name":"Work Shadowing","credits":2,"status":"O","type":"ESD"},
+      {"code":"CML4201","name":"Entrepreneurship","credits":2,"status":"C","type":"CST"},
+      {"code":"CML4202","name":"Human Resource Management","credits":2,"status":"O","type":"CST"}
+    ]
+  },
+  {
+    "semester": "Year 4 Semester 2",
+    "courses": [
+      {"code":"MTT4820","name":"Research Project","credits":8,"status":"C","type":"ESD"},
+      {"code":"MTT4311","name":"Advanced Materials","credits":3,"status":"O","type":"ESD"},
+      {"code":"MTT4312","name":"Advanced Instrumental Techniques and Characterization of Materials","credits":3,"status":"O","type":"ESD"},
+      {"code":"MTT4213","name":"Manufacturing Systems","credits":2,"status":"O","type":"ESD"},
+      {"code":"MTT4114","name":"Quality Management","credits":1,"status":"C","type":"ESD"},
+      {"code":"MTT4215","name":"Cleaner Production","credits":2,"status":"C","type":"ESD"},
+      {"code":"MTT4216","name":"Industrial Metrology","credits":2,"status":"O","type":"ESD"},
+      {"code":"MTT4217","name":"Composite Materials","credits":2,"status":"O","type":"ESD"},
+      {"code":"MTT4218","name":"Paint Technology","credits":2,"status":"O","type":"ESD"}
+    ]
+  }
+]
